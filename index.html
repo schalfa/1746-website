@@ -132,7 +132,7 @@
 <div class="toast" id="toast"></div>
 <script>
   // Isi dua nilai ini setelah membuat project Supabase. Jangan pernah memasukkan service_role key di sini.
-  const SUPABASE_URL = "https://olqeacikbjlerfmcthne.supabase.co/rest/v1/";
+  const SUPABASE_URL = "https://olqeacikbjlerfmcthne.supabase.co";
   const SUPABASE_ANON_KEY = "sb_publishable_6E-WWSKkKM3MVN930x-zWg_LryKfNJQ";
   const configured = !SUPABASE_URL.startsWith("GANTI_") && !SUPABASE_ANON_KEY.startsWith("GANTI_");
   const db = configured ? window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY) : null;
